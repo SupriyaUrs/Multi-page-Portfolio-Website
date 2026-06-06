@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio - Skills</title>
+  <meta name="description" content="Explore my technical expertise in front-end development, UI/UX design, responsive layouts, version control, and web technologies.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <nav class="navbar" id="navbar">
+      <a href="index.html" class="logo">PORTFOLIO</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html" class="active">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="theme-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+        <div class="menu-btn" id="menu-btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Skills Section -->
+  <section class="skills-section">
+    <div class="container">
+      <h2 class="section-title fade-in-scroll">Technical <span>Skills</span></h2>
+      <p class="skills-intro fade-in-scroll">
+        I possess a strong foundation in programming, web development, and problem-solving. Through academic projects and continuous learning, I have developed technical expertise in both frontend and backend technologies while strengthening my analytical and teamwork abilities.
+      </p>
+
+      <div class="skills-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; margin-bottom: 2.5rem;">
+        
+        <!-- Category 1: Programming Languages -->
+        <div class="glass-card fade-in-scroll" style="display: flex; flex-direction: column; height: 100%;">
+          <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 1.8rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.75rem;">
+            <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2); display: flex; justify-content: center; align-items: center; color: var(--accent-blue);"><i class="fas fa-code"></i></div>
+            Programming Languages
+          </h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; flex-grow: 1; align-content: flex-start;">
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fas fa-terminal" style="color: var(--accent-blue);"></i> C
+            </div>
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fas fa-terminal" style="color: var(--accent-purple);"></i> C++
+            </div>
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fab fa-java" style="color: #e76f51;"></i> Java
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Frontend Development -->
+        <div class="glass-card fade-in-scroll" style="display: flex; flex-direction: column; height: 100%;">
+          <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 1.8rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.75rem;">
+            <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(168, 85, 247, 0.1); border: 1px solid rgba(168, 85, 247, 0.2); display: flex; justify-content: center; align-items: center; color: var(--accent-purple);"><i class="fas fa-laptop-code"></i></div>
+            Frontend Development
+          </h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; flex-grow: 1; align-content: flex-start;">
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fab fa-html5" style="color: #f06529;"></i> HTML
+            </div>
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fab fa-css3-alt" style="color: #2965f1;"></i> CSS
+            </div>
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fab fa-js" style="color: #f0db4f;"></i> JavaScript
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: Backend Development -->
+        <div class="glass-card fade-in-scroll" style="display: flex; flex-direction: column; height: 100%;">
+          <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 1.8rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.75rem;">
+            <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(236, 72, 153, 0.1); border: 1px solid rgba(236, 72, 153, 0.2); display: flex; justify-content: center; align-items: center; color: var(--accent-pink);"><i class="fas fa-server"></i></div>
+            Backend Development
+          </h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; flex-grow: 1; align-content: flex-start;">
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fab fa-node-js" style="color: #3c873a;"></i> Node.js
+            </div>
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fas fa-microchip" style="color: var(--accent-purple);"></i> Express.js
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 4: Database -->
+        <div class="glass-card fade-in-scroll" style="display: flex; flex-direction: column; height: 100%;">
+          <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 1.8rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.75rem;">
+            <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2); display: flex; justify-content: center; align-items: center; color: var(--accent-blue);"><i class="fas fa-database"></i></div>
+            Database
+          </h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; flex-grow: 1; align-content: flex-start;">
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fas fa-database" style="color: #4db33d;"></i> MongoDB
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 5: Soft Skills -->
+        <div class="glass-card fade-in-scroll" style="display: flex; flex-direction: column; height: 100%; grid-column: span 1;">
+          <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 1.8rem; color: var(--text-primary); display: flex; align-items: center; gap: 0.75rem;">
+            <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(236, 72, 153, 0.1); border: 1px solid rgba(236, 72, 153, 0.2); display: flex; justify-content: center; align-items: center; color: var(--accent-pink);"><i class="fas fa-user-friends"></i></div>
+            Soft Skills
+          </h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; flex-grow: 1; align-content: flex-start;">
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fas fa-brain" style="color: var(--accent-blue);"></i> Problem Solving
+            </div>
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fas fa-clock" style="color: var(--accent-purple);"></i> Time Management
+            </div>
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fas fa-users" style="color: var(--accent-pink);"></i> Teamwork
+            </div>
+            <div class="project-tag" style="font-size: 1rem; padding: 0.6rem 1.2rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 0.6rem; cursor: default; transition: all var(--transition-normal);">
+              <i class="fas fa-fire" style="color: var(--accent-blue);"></i> Self-Motivation
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll-to-Top Button -->
+  <button id="scroll-top" class="scroll-top" aria-label="Scroll to Top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>PORTFOLIO</h3>
+          <p>Building gorgeous, high-performing websites and digital interfaces. Let's create something amazing together.</p>
+          <div class="socials">
+            <a href="https://github.com/SupriyaUrs/lab02.git" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fhithashree-ks-portfolio%2Evercel%2Eapp&urlhash=jGhq&mt=-45aJNorjiamGV5AvISzQCCYInjW6HxMfkRdUjgyaXRTTRUi6DjdGHSGFi5b17QxHy2PoHBjNw_vpl6pS5xHiULCG_Rw&isSdui=true" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Get In Touch</h4>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;"><i class="fas fa-envelope" style="color: var(--accent-purple); margin-right: 0.5rem;"></i> supriya.urs.k.r@gmail.com</p>
+          <p style="color: var(--text-secondary);"><i class="fas fa-phone" style="color: var(--accent-pink); margin-right: 0.5rem;"></i> +91 8310097273</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color: var(--accent-pink);"></i> by Your Name</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

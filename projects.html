@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supriya K R | Portfolio - Projects</title>
+  <meta name="description" content="Browse through my latest web applications, calculators, weather forecasting apps, and interactive projects.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <nav class="navbar" id="navbar">
+      <a href="index.html" class="logo">PORTFOLIO</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="theme-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+        <div class="menu-btn" id="menu-btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Projects Section -->
+  <section class="projects-section">
+    <div class="container">
+      <h2 class="section-title fade-in-scroll">My <span>Projects</span></h2>
+      
+      <div class="projects-grid">
+
+        <!-- Project 1: Blood Group Prediction Using Fingerprint -->
+        <article class="glass-card project-card fade-in-scroll">
+          <div class="project-img-wrapper">
+            <img src="images/project1.png" alt="Blood Group Prediction Using Fingerprint">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">🩸 Blood Group Prediction Using Fingerprint</h3>
+            <p class="project-desc">
+              Built a deep learning-based biometric system to predict blood groups from fingerprint images. Implemented image preprocessing, feature extraction, and CNN-based classification models to identify ABO and Rh blood groups. Evaluated multiple CNN architectures and achieved a maximum accuracy of 93.5%. The solution offers a non-invasive, hygienic, and efficient approach for blood group identification, making it suitable for healthcare and emergency applications.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">TensorFlow</span>
+              <span class="project-tag">Keras</span>
+              <span class="project-tag">OpenCV</span>
+              <span class="project-tag">Deep Learning</span>
+              <span class="project-tag">Flask</span>
+              <span class="project-tag">Machine Learning</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Care-Navigator – AI-Assisted Healthcare Recommendation System -->
+        <article class="glass-card project-card fade-in-scroll">
+          <div class="project-img-wrapper">
+            <img src="images/project3.png" alt="Care-Navigator – AI-Assisted Healthcare Recommendation System">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">🏥 Care-Navigator – AI-Assisted Healthcare Recommendation System</h3>
+            <p class="project-desc">
+              Developed an intelligent healthcare platform that guides patients from symptom identification to specialist consultation through a unified workflow. The system evaluates symptoms, recommends appropriate medical specialists, and provides doctor discovery with appointment scheduling capabilities. Integrated secure user authentication, real-time booking management, and responsive dashboards to deliver a streamlined healthcare experience while reducing patient uncertainty and wait times.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">REST APIs</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Neural-Shield – Adversarial AI Traffic Firewall -->
+        <article class="glass-card project-card fade-in-scroll">
+          <div class="project-img-wrapper">
+            <img src="images/project2.png" alt="Neural-Shield – Adversarial AI Traffic Firewall">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">🛡️ Neural-Shield – Adversarial AI Traffic Firewall</h3>
+            <p class="project-desc">
+              Built an AI-powered firewall that analyzes the intent of web traffic instead of relying on traditional signatures. Uses machine learning and small language models to detect prompt injection attacks, malicious requests, and evolving cyber threats in real time, while providing monitoring dashboards and automated incident reports.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">FastAPI</span>
+              <span class="project-tag">React.js</span>
+              <span class="project-tag">Transformers</span>
+              <span class="project-tag">Docker</span>
+              <span class="project-tag">SQLite</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll-to-Top Button -->
+  <button id="scroll-top" class="scroll-top" aria-label="Scroll to Top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>PORTFOLIO</h3>
+          <p>Building gorgeous, high-performing websites and digital interfaces. Let's create something amazing together.</p>
+          <div class="socials">
+            <a href="https://github.com" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/supriya-urs-b2053240b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Get In Touch</h4>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;"><i class="fas fa-envelope" style="color: var(--accent-purple); margin-right: 0.5rem;"></i> supriya.urs.k.r@gmail.com</p>
+          <p style="color: var(--text-secondary);"><i class="fas fa-phone" style="color: var(--accent-pink); margin-right: 0.5rem;"></i> +91 8310097273</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Supriya K R. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color: var(--accent-pink);"></i> by Supriya K R</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
